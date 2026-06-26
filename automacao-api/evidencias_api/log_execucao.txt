@@ -1,0 +1,26 @@
+================================
+Iniciando teste API
+Produto ID: 1
+Requisição GET enviada.
+Status Code: 200
+Produto: Essence Mascara Lash Princess
+Preço: 9.99
+Teste GET finalizado com sucesso.
+================================
+================================
+Iniciando teste POST
+Requisição POST enviada.
+Status Code: 201
+ID Criado: 195
+Título: Notebook Gamer
+Teste POST finalizado com sucesso.
+================================
+================================
+Teste de campos obrigatórios
+Requisição POST enviada.
+Status retornado: 201
+Resposta recebida da API.
+Teste finalizado.
+================================
+
+Process finished with exit code 0
